@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compte Rendu - TP1 Python</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .page {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #2c3e50;
+            margin: 5px 0;
+        }
+        .header h3 {
+            color: #7f8c8d;
+            margin: 5px 0;
+            font-weight: normal;
+        }
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            font-weight: bold;
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        h2 {
+            color: #2980b9;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+        h3 {
+            color: #34495e;
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+        pre.code-block {
+            background-color: #2b2b2b;
+            color: #a9b7c6;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            white-space: pre-wrap; /* هذه الخاصية تجعل النص ينزل للسطر الموالي تلقائيا */
+            word-wrap: break-word;
+            border-left: 4px solid #3498db;
+        }
+        pre.execution-block {
+            background-color: #0c0c0c;
+            color: #00ff00;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            white-space: pre-wrap; /* هذه الخاصية تجعل النص ينزل للسطر الموالي تلقائيا */
+            word-wrap: break-word;
+            border-left: 4px solid #2ecc71;
+        }
+        /* Syntax highlighting */
+        .kw { color: #cc7832; font-weight: bold; }
+        .str { color: #6a8759; }
+        .func { color: #ffc66d; }
+        .cmt { color: #808080; font-style: italic; }
+        .num { color: #6897bb; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="header">
+            <h1>Compte Rendu des Travaux Pratiques</h1>
+            <h2>Programmation Python</h2>
+            <h3>TP1 : Les bases de Python</h3>
+        </div>
+
+        <div class="student-info">
+            <div>Nom et Prénom : Gaidi Youssef</div>
+            <div>Classe : 1 SI G2</div>
+        </div>
+
+        <!-- Exercice 1 -->
+        <div class="exercise">
+            <h2>Exercice 1</h2>
+            
+            <h3>Code Python (hello.py) :</h3>
+<pre class="code-block">
+<span class="func">print</span>(<span class="str">'Bonjour tout le monde'</span>)
+
+<span class="func">print</span>(<span class="str">'Bonjour'</span>, end=<span class="str">''</span>)
+<span class="func">print</span>(<span class="str">'tout le monde'</span>)
+
+nom1 = <span class="str">'Ahmed'</span>
+<span class="func">print</span>(<span class="str">'Bonjour'</span>, nom1, sep=<span class="str">'\t\t'</span>)
+
+nom2 = <span class="str">'Mounir'</span>
+<span class="func">print</span>(<span class="str">f'Bonjour {nom1} et {nom2}'</span>)
+
+nom3 = <span class="func">input</span>(<span class="str">'Donner votre nom: '</span>)
+<span class="func">print</span>(<span class="str">f'Bonjour {nom3}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Bonjour tout le monde
+Bonjourtout le monde
+Bonjour		Ahmed
+Bonjour Ahmed et Mounir
+Donner votre nom: Sami
+Bonjour Sami
+</pre>
+        </div>
+
+        <!-- Exercice 2 -->
+        <div class="exercise">
+            <h2>Exercice 2</h2>
+            
+            <h3>Code Python (ex2.py) :</h3>
+<pre class="code-block">
+x = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Donner un 1er entier: '</span>))
+y = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Donner un 2ème entier: '</span>))
+z = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Donner un 3ème entier: '</span>))
+
+<span class="func">print</span>(<span class="str">f'La somme des entiers est: {x + y + z}'</span>)
+<span class="func">print</span>(<span class="str">f'Le produit des entiers est: {x * y * z}'</span>)
+
+<span class="func">print</span>(<span class="str">'-'</span> * <span class="num">30</span>)
+
+a = <span class="func">float</span>(<span class="func">input</span>(<span class="str">'Donner un 1er réel: '</span>))
+b = <span class="func">float</span>(<span class="func">input</span>(<span class="str">'Donner un 2ème réel: '</span>))
+c = <span class="func">float</span>(<span class="func">input</span>(<span class="str">'Donner un 3ème réel: '</span>))
+
+<span class="func">print</span>(<span class="str">f'La somme des réels est: {a + b + c}'</span>)
+<span class="func">print</span>(<span class="str">f'Le produit des réels est: {a * b * c}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner un 1er entier: 2
+Donner un 2ème entier: 3
+Donner un 3ème entier: 4
+La somme des entiers est: 9
+Le produit des entiers est: 24
+------------------------------
+Donner un 1er réel: 1.5
+Donner un 2ème réel: 2.0
+Donner un 3ème réel: 3.5
+La somme des réels est: 7.0
+Le produit des réels est: 10.5
+</pre>
+        </div>
+
+        <!-- Exercice 3 -->
+        <div class="exercise">
+            <h2>Exercice 3</h2>
+            <p>Prédiction des affichages attendus pour chaque bloc de code :</p>
+            
+            <h3>Bloc 1 :</h3>
+<pre class="execution-block">
+DÉPARTEMENT INFORMATIQUE
+Dépamati
+</pre>
+
+            <h3>Bloc 2 :</h3>
+<pre class="execution-block">
+Le carré de -10 est 100
+La valeur absolue de -10 est 10
+5/2 = 2.5
+5//2 = 2
+</pre>
+
+            <h3>Bloc 3 (Exemple avec a = 9) :</h3>
+<pre class="execution-block">
+Donner un nombre réel positif: 9.0
+La racine de 9.0 est 3.0
+Ln(9.0) = 2.1972245773362196
+</pre>
+
+            <h3>Bloc 4 :</h3>
+<pre class="execution-block">
+Maintenant x=7 et y=2.5
+</pre>
+        </div>
+
+        <!-- Exercice 4 -->
+        <div class="exercise">
+            <h2>Exercice 4</h2>
+            
+            <h3>Code Python (ex4.py) :</h3>
+<pre class="code-block">
+n = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Donner un entier: '</span>))
+
+carre = n ** <span class="num">2</span>
+cube = n ** <span class="num">3</span>
+val_abs = <span class="func">abs</span>(n)
+
+<span class="func">print</span>(<span class="str">f'Le carré de {n} est {carre}'</span>)
+<span class="func">print</span>(<span class="str">f'Le cube de {n} est {cube}'</span>)
+<span class="func">print</span>(<span class="str">f'La valeur absolue de {n} est {val_abs}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner un entier: -4
+Le carré de -4 est 16
+Le cube de -4 est -64
+La valeur absolue de -4 est 4
+</pre>
+        </div>
+
+        <!-- Exercice 5 -->
+        <div class="exercise">
+            <h2>Exercice 5</h2>
+            
+            <h3>Code Python (degré.py) :</h3>
+<pre class="code-block">
+celsius = <span class="func">float</span>(<span class="func">input</span>(<span class="str">'Donner le degré en Celsius: '</span>))
+fahrenheit = (celsius * <span class="num">9</span>/<span class="num">5</span>) + <span class="num">32</span>
+
+<span class="func">print</span>(<span class="str">f'{celsius} degrés Celsius = {fahrenheit} degrés Fahrenheit'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner le degré en Celsius: 25.5
+25.5 degrés Celsius = 77.9 degrés Fahrenheit
+</pre>
+        </div>
+
+        <!-- Exercice 6 -->
+        <div class="exercise">
+            <h2>Exercice 6</h2>
+            
+            <h3>Code Python (complexe.py) :</h3>
+<pre class="code-block">
+<span class="kw">import</span> math
+
+p_reelle = <span class="func">float</span>(<span class="func">input</span>(<span class="str">'Donner la partie réelle: '</span>))
+p_imag = <span class="func">float</span>(<span class="func">input</span>(<span class="str">'Donner la partie imaginaire: '</span>))
+
+module_formule = math.<span class="func">sqrt</span>(p_reelle**<span class="num">2</span> + p_imag**<span class="num">2</span>)
+<span class="func">print</span>(<span class="str">f'Le module avec la formule est: {module_formule}'</span>)
+
+c = <span class="func">complex</span>(p_reelle, p_imag)
+c_module = <span class="func">abs</span>(c)
+<span class="func">print</span>(<span class="str">f'Le module du nombre complexe est {c_module}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner la partie réelle: 3
+Donner la partie imaginaire: 4
+Le module avec la formule est: 5.0
+Le module du nombre complexe est 5.0
+</pre>
+        </div>
+
+        <!-- Exercice 7 -->
+        <div class="exercise">
+            <h2>Exercice 7</h2>
+            
+            <h3>Code Python (durée.py) :</h3>
+<pre class="code-block">
+duree = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Donner une durée en secondes: '</span>))
+
+heures = duree // <span class="num">3600</span>
+reste = duree % <span class="num">3600</span>
+minutes = reste // <span class="num">60</span>
+secondes = reste % <span class="num">60</span>
+
+<span class="func">print</span>(<span class="str">f'{duree} Secondes = {heures} Heures, '</span>
+      <span class="str">f'{minutes} Minutes et {secondes} Secondes'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner une durée en secondes: 95076
+95076 Secondes = 26 Heures, 24 Minutes et 36 Secondes
+</pre>
+        </div>
+
+    </div>
+</body>
+</html>
